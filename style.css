@@ -1,0 +1,16 @@
+h1{
+   font-size: large;
+   font-family: 'Times New Roman', Times, serif;
+   font-style: oblique;
+   color:brown;
+}
+
+*{
+    background-color: bisque;
+}
+
+.cl{
+    font-size: larger;
+    color: red;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
